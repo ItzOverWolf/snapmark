@@ -1,0 +1,84 @@
+#include <windows.h>
+#include <commctrl.h>
+
+1 ICON "icon.ico"
+1 RT_MANIFEST "app.manifest"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "Snapmark"
+      VALUE "FileDescription", "Snapmark"
+      VALUE "FileVersion", "1.0.0"
+      VALUE "InternalName", "Snapmark"
+      VALUE "OriginalFilename", "Snapmark.exe"
+      VALUE "ProductName", "Snapmark"
+      VALUE "ProductVersion", "1.0.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
+
+101 DIALOGEX 0, 0, 362, 292
+STYLE DS_SHELLFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "Snapmark Settings"
+FONT 9, "Segoe UI", 400, 0, 0x1
+BEGIN
+  GROUPBOX "Capture shortcuts (click a box, then press the keys you want)", -1, 7, 6, 348, 52
+  LTEXT "", 1200, 16, 22, 66, 9
+  PUSHBUTTON "", 1000, 84, 19, 90, 14
+  LTEXT "", 1201, 182, 22, 84, 9
+  PUSHBUTTON "", 1001, 268, 19, 80, 14
+  LTEXT "", 1108, 16, 40, 332, 16
+  GROUPBOX "Editor shortcuts (while drawing on a screenshot)", -1, 7, 62, 348, 130
+  LTEXT "", 1202, 16, 78, 66, 9
+  PUSHBUTTON "", 1002, 84, 75, 90, 14
+  LTEXT "", 1203, 16, 94, 66, 9
+  PUSHBUTTON "", 1003, 84, 91, 90, 14
+  LTEXT "", 1204, 16, 110, 66, 9
+  PUSHBUTTON "", 1004, 84, 107, 90, 14
+  LTEXT "", 1205, 16, 126, 66, 9
+  PUSHBUTTON "", 1005, 84, 123, 90, 14
+  LTEXT "", 1206, 16, 142, 66, 9
+  PUSHBUTTON "", 1006, 84, 139, 90, 14
+  LTEXT "", 1207, 16, 158, 66, 9
+  PUSHBUTTON "", 1007, 84, 155, 90, 14
+  LTEXT "", 1208, 16, 174, 66, 9
+  PUSHBUTTON "", 1008, 84, 171, 90, 14
+  LTEXT "", 1209, 182, 78, 84, 9
+  PUSHBUTTON "", 1009, 268, 75, 80, 14
+  LTEXT "", 1210, 182, 94, 84, 9
+  PUSHBUTTON "", 1010, 268, 91, 80, 14
+  LTEXT "", 1211, 182, 110, 84, 9
+  PUSHBUTTON "", 1011, 268, 107, 80, 14
+  LTEXT "", 1212, 182, 126, 84, 9
+  PUSHBUTTON "", 1012, 268, 123, 80, 14
+  LTEXT "", 1213, 182, 142, 84, 9
+  PUSHBUTTON "", 1013, 268, 139, 80, 14
+  LTEXT "", 1214, 182, 158, 84, 9
+  PUSHBUTTON "", 1014, 268, 155, 80, 14
+  LTEXT "", 1215, 182, 174, 84, 9
+  PUSHBUTTON "", 1015, 268, 171, 80, 14
+  GROUPBOX "Saving and startup", -1, 7, 196, 348, 68
+  LTEXT "Save folder", -1, 16, 211, 42, 9
+  EDITTEXT 1100, 60, 209, 196, 13, ES_AUTOHSCROLL
+  PUSHBUTTON "Browse...", 1101, 260, 208, 42, 14
+  PUSHBUTTON "Open", 1106, 306, 208, 42, 14
+  AUTOCHECKBOX "Also save a file every time I copy", 1102, 16, 227, 220, 10
+  AUTOCHECKBOX "Show a notification after saving", 1103, 16, 239, 220, 10
+  AUTOCHECKBOX "Start Snapmark when Windows starts", 1104, 16, 251, 220, 10
+  PUSHBUTTON "Reset to defaults", 1105, 7, 270, 74, 15
+  DEFPUSHBUTTON "Save", IDOK, 231, 270, 60, 15
+  PUSHBUTTON "Cancel", IDCANCEL, 295, 270, 60, 15
+END
